@@ -16,8 +16,9 @@ id_ed25519*
 *secret*
 *credentials*
 
-# Logs and temporary outputs
+# Logs and temporary outputs (allow synthetic sample_* logs for tool tests/demos)
 *.log
+!**/sample_*.log
 *.tmp
 *.swp
 

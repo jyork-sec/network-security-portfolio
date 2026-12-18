@@ -25,7 +25,7 @@ All labs, configurations, and tests in this repository are conducted exclusively
 | 03 | *Isolated Virtual Lab & Network Segmentation* | Virtualized networking, subnets, routing, firewall rules | Planned |
 | 04 | *Authentication, IAM & Log Investigation* | Access controls, `auth.log` triage, incident documentation | Planned |
 | 05 | *Security Monitoring & SIEM Basics* | Log ingestion, detection rules, alert triage & remediation | Planned |
-| 06 | *Python Log Parser & Network Diagnostics* | Python fundamentals, structured log analysis, automation | Planned |
+| 06 | [Python SSH Auth Log Analyzer](tools-and-scripts/auth-log-analyzer/README.md) | Python 3 stdlib, regex log parsing, brute-force & spray triage, unit tests | Complete |
 
 *(Completed projects will link directly to their write-ups in [`labs/`](labs/).)*
 
