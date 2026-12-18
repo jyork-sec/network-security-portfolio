@@ -1,33 +1,38 @@
-# Network Security Portfolio
+# Network Security & Cybersecurity Home Lab Portfolio
 
-A structured collection of my hands-on network security labs, packet analysis write-ups, Linux hardening exercises, and small networking scripts.
+**Maintained by Jacob York (`SleepySki`)**
+
+A structured portfolio documenting my hands-on **Cybersecurity Home Lab** — covering Linux/Ubuntu administration, TCP/IP packet analysis, authentication and access control, system hardening, security monitoring/log analysis, and Python scripting.
 
 ## Scope & Responsible Practice
-All labs, packet captures, and tests documented in this repository are performed exclusively in **private, isolated home lab environments** or authorized learning platforms. Any sensitive identifiers (public IPs, personal hostnames, credentials, keys, or private traffic) are sanitized before publishing.
+All labs, configurations, and tests in this repository are conducted exclusively in **private, isolated virtualized home lab environments** or authorized learning platforms. Sensitive identifiers (public IPs, personal hostnames, credentials, keys, and raw private traffic) are sanitized before publishing.
 
 ## Repository Structure
 
 | Directory | Purpose |
 | :--- | :--- |
-| [`labs/`](labs/) | Hands-on lab write-ups with topology diagrams, steps, findings, and defensive takeaways |
-| [`tools-and-scripts/`](tools-and-scripts/) | Small Python and Bash scripts for network diagnostics, log parsing, and automation |
-| [`notes/`](notes/) | Concise study notes and command cheat sheets (TCP/IP, Wireshark filters, Linux networking) |
-| [`templates/`](templates/) | Reusable documentation template to keep every project write-up consistent |
+| [`labs/`](labs/) | Step-by-step home lab write-ups with topology diagrams, investigation logs, findings, and remediation steps |
+| [`tools-and-scripts/`](tools-and-scripts/) | Small Python and Bash scripts for log parsing, network diagnostics, and lab automation |
+| [`notes/`](notes/) | Reference notes covering TCP/IP, Wireshark/`tcpdump` filters, Linux administration, IAM, and NIST concepts |
+| [`templates/`](templates/) | Reusable documentation template to keep every investigation and lab write-up clear and consistent |
 
-## Project Index
+## Lab & Project Roadmap
 
-| # | Project | Focus Area | Status |
+| # | Project | Focus Areas | Status |
 | :-: | :--- | :--- | :--- |
-| 01 | *Packet Capture & Protocol Analysis* | Wireshark, `tcpdump`, TCP/DNS/HTTP | Planned |
-| 02 | *Linux Host Firewall & SSH Hardening* | `ufw`/`nftables`, SSH key auth, logging | Planned |
-| 03 | *Isolated Home Lab Network & Segmentation* | Virtual networking, subnets, firewall rules | Planned |
-| 04 | *Port Scanning Detection & Defense* | `nmap` mechanics, firewall logging, IDS basics | Planned |
+| 01 | *Packet Capture & Protocol Analysis* | TCP/IP, Wireshark, `tcpdump`, DNS/HTTP/TLS | Planned |
+| 02 | *Ubuntu Linux Hardening & Host Firewall* | Linux/Ubuntu, `ufw`/`nftables`, SSH key auth, least privilege | Planned |
+| 03 | *Isolated Virtual Lab & Network Segmentation* | Virtualized networking, subnets, routing, firewall rules | Planned |
+| 04 | *Authentication, IAM & Log Investigation* | Access controls, `auth.log` triage, incident documentation | Planned |
+| 05 | *Security Monitoring & SIEM Basics* | Log ingestion, detection rules, alert triage & remediation | Planned |
+| 06 | *Python Log Parser & Network Diagnostics* | Python fundamentals, structured log analysis, automation | Planned |
 
-*(Each completed project will link directly to its write-up in [`labs/`](labs/).)*
+*(Completed projects will link directly to their write-ups in [`labs/`](labs/).)*
 
-## How I Document Projects
-Every lab follows the structure in [`templates/project-writeup-template.md`](templates/project-writeup-template.md):
-1. **Objective** — What network security concept or threat is being studied
-2. **Environment & Topology** — Isolated lab layout and addressing (RFC 1918 private ranges)
-3. **Walkthrough** — Reproducible commands, filters, and configuration snippets
-4. **Findings & Defensive Takeaways** — What the traffic/logs show and how to harden against real-world risk
+## Documentation Standard
+Every lab follows [`templates/project-writeup-template.md`](templates/project-writeup-template.md):
+1. **Objective** — Security concept, threat, or operational skill being practiced
+2. **Environment & Topology** — Isolated virtualized lab layout (RFC 1918 private addressing)
+3. **Walkthrough** — Reproducible commands, filters, and configuration baselines
+4. **Findings & Analysis** — Evidence from packet captures, system logs, or test outputs
+5. **Remediation & Defensive Takeaways** — Practical hardening and monitoring recommendations
