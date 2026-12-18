@@ -1,0 +1,43 @@
+# Packet captures (never commit raw/unsanitized captures)
+*.pcap
+*.pcapng
+*.cap
+
+# Private keys, certificates, and secrets
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+id_rsa*
+id_ed25519*
+.env
+.env.*
+*secret*
+*credentials*
+
+# Logs and temporary outputs
+*.log
+*.tmp
+*.swp
+
+# Virtual machines and lab images
+*.vmdk
+*.vdi
+*.qcow2
+*.ova
+*.ovf
+*.iso
+.vagrant/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
