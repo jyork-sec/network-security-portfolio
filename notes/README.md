@@ -1,7 +1,6 @@
 # Reference Notes
 
-Concise personal study notes and command references covering:
-- TCP/IP & OSI fundamentals
-- Wireshark display filters and `tcpdump` flags
-- Linux networking commands (`ip`, `ss`, `dig`, `ufw`, `nft`)
-- Common ports, protocols, and security baselines
+Concise personal study notes and command references built while learning network security and operating my Ubuntu home lab.
+
+## Available Notes
+- [**Network Security Command Reference (Ubuntu Linux)**](network-security-command-reference.md) — Interfaces & routing (`ip`), listening sockets (`ss`), DNS (`dig`), `tcpdump` & Wireshark filters, TLS/HTTP (`curl`/`openssl`), `ufw`/SSH hardening, log triage, and daily Git workflow.
