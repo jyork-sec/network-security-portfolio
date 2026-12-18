@@ -1,6 +1,6 @@
 # Network Security & Cybersecurity Home Lab Portfolio
 
-**Maintained by Jacob York (`SleepySki`)**
+**Maintained by Jacob York (`jyork-sec`)**
 
 A structured portfolio documenting my hands-on **Cybersecurity Home Lab** — covering Linux/Ubuntu administration, TCP/IP packet analysis, authentication and access control, system hardening, security monitoring/log analysis, and Python scripting.
 
