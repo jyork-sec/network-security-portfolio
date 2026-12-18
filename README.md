@@ -20,7 +20,7 @@ All labs, configurations, and tests in this repository are conducted exclusively
 
 | # | Project | Focus Areas | Status |
 | :-: | :--- | :--- | :--- |
-| 01 | *Packet Capture & Protocol Analysis* | TCP/IP, Wireshark, `tcpdump`, DNS/HTTP/TLS | Planned |
+| 01 | [Packet Capture & Protocol Analysis](labs/01-packet-capture-protocol-analysis/README.md) | TCP/IP, `tcpdump`, DNS/TCP/TLS 1.3, Wireshark filters | Complete |
 | 02 | *Ubuntu Linux Hardening & Host Firewall* | Linux/Ubuntu, `ufw`/`nftables`, SSH key auth, least privilege | Planned |
 | 03 | *Isolated Virtual Lab & Network Segmentation* | Virtualized networking, subnets, routing, firewall rules | Planned |
 | 04 | *Authentication, IAM & Log Investigation* | Access controls, `auth.log` triage, incident documentation | Planned |
